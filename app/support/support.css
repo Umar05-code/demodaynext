@@ -1,0 +1,53 @@
+.support{
+    padding:100px 20px;
+    background:#f5f7fb;
+}
+
+.support h1{
+    text-align:center;
+    font-size:52px;
+}
+
+.support>div>p{
+    text-align:center;
+    max-width:700px;
+    margin:20px auto 60px;
+    color:#666;
+}
+
+.support-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.support-card{
+    background:#fff;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.support-card:hover{
+    transform:translateY(-8px);
+}
+
+.support-card h2{
+    margin-bottom:15px;
+}
+
+.support-card p{
+    color:#666;
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+.support-card button{
+    padding:12px 30px;
+    border:none;
+    border-radius:30px;
+    background:#2563eb;
+    color:#fff;
+    cursor:pointer;
+}

@@ -1,0 +1,23 @@
+.products-hero{
+    background:#f6f8fb;
+    padding:80px 20px;
+    text-align:center;
+}
+
+.products-hero h1{
+    font-size:54px;
+    margin-bottom:20px;
+}
+
+.products-hero p{
+    color:#666;
+    max-width:700px;
+    margin:auto;
+    line-height:1.8;
+}
+
+.container{
+    max-width:1300px;
+    margin:auto;
+    padding:40px 20px;
+}

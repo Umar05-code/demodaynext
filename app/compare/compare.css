@@ -1,0 +1,43 @@
+.compare-page{
+    padding:100px 20px;
+    background:#f8f9fc;
+}
+
+.compare-page h1{
+    text-align:center;
+    font-size:52px;
+}
+
+.subtitle{
+    text-align:center;
+    color:#666;
+    margin:20px 0 60px;
+}
+
+.table-wrapper{
+    overflow-x:auto;
+}
+
+.compare-table{
+    width:100%;
+    border-collapse:collapse;
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.compare-table th{
+    background:#2563eb;
+    color:white;
+    padding:18px;
+}
+
+.compare-table td{
+    padding:18px;
+    border-bottom:1px solid #eee;
+    text-align:center;
+}
+
+.compare-table tr:hover{
+    background:#f5f7ff;
+}

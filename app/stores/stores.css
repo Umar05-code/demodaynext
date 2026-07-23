@@ -1,0 +1,48 @@
+.stores{
+    max-width:1200px;
+    margin:60px auto;
+    padding:20px;
+}
+
+.stores h1{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.stores-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:25px;
+}
+
+.store-card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.store-card h2{
+    margin-bottom:15px;
+}
+
+.store-card p{
+    color:#666;
+    margin:8px 0;
+}
+
+.map-btn{
+    margin-top:20px;
+    width:100%;
+    padding:14px;
+    border:none;
+    background:#2563eb;
+    color:white;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.map-btn:hover{
+    background:#1d4ed8;
+}

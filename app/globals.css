@@ -1,0 +1,14 @@
+@import './products/products.css';
+@import './components/Products/ProductPage.css';
+@import './about/about.css';
+@import './news/news.css';
+@import './support/support.css';
+@import './contact/contact.css';
+@import './stores/stores.css';
+@import './accessories/acessories.css';
+@import './compare/compare.css';
+@import './login/login.css';
+@import './signup/signup.css';
+@import './download/download.css';
+@import './privacy/policy.css';
+@import './terms/policy.css';

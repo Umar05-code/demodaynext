@@ -1,0 +1,63 @@
+.accessories-page{
+    padding:100px 20px;
+    background:#f8f9fc;
+}
+
+.accessories-page h1{
+    text-align:center;
+    font-size:52px;
+}
+
+.subtitle{
+    text-align:center;
+    color:#666;
+    margin:20px auto 60px;
+}
+
+.accessories-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+
+.accessory-card{
+    background:#fff;
+    border-radius:20px;
+    padding:30px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.accessory-card:hover{
+    transform:translateY(-8px);
+}
+
+.accessory-card img{
+    width:180px;
+    height:180px;
+    object-fit:contain;
+}
+
+.accessory-card h2{
+    margin:20px 0 10px;
+}
+
+.accessory-card p{
+    color:#2563eb;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.accessory-card button{
+    padding:12px 30px;
+    border:none;
+    border-radius:30px;
+    background:#2563eb;
+    color:white;
+    cursor:pointer;
+}
+
+.accessory-card button:hover{
+    background:#1d4ed8;
+}
